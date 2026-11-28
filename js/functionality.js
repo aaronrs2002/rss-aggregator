@@ -6,7 +6,7 @@ const paths = [{ rssEndpoint: 'https://mechanized-aesthetics.net/php-relays/publ
 const DEFAULT_FEEDS = [
     { name: 'aaronrs2002-blog', address: 'https://aaronrstst.blogspot.com/feeds/posts/default?alt=rss' },
     { name: 'All NASA', address: 'https://www.nasa.gov/feed/' },
-    /*{ name: 'Yahoo News', address: 'http://news.yahoo.com/rss' },*/
+    { name: 'Yahoo News', address: 'https://news.yahoo.com/rss' },
     { name: 'My Discussions with AI', address: 'https://discussionswithai.blogspot.com/feeds/posts/default?alt=rss' },
     { name: 'The Missing Details', address: 'https://the-missing-details.blogspot.com/feeds/posts/default?alt=rss' },
     { name: 'web-presence.biz blog', address: 'https://web-presence-news.blogspot.com/feeds/posts/default?alt=rss' }
